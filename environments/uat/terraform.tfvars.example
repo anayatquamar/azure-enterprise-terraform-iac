@@ -1,0 +1,3 @@
+rg_name   = "rg-iac-uat-001"
+location  = "eastus2"
+vnet_cidr = "10.20.0.0/16"
